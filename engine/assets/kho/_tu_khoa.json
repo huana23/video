@@ -3622,5 +3622,13 @@
    "thú bụt"
   ],
   "may_ve": 1
+ },
+ "ve_tien_bo_hoa": {
+  "ten": "tiền và bó hoa",
+  "tu_khoa": [
+   "tiền",
+   "bó hoa"
+  ],
+  "may_ve": 1
  }
 }

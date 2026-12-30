@@ -3638,5 +3638,12 @@
    "quyển sách"
   ],
   "may_ve": 1
+ },
+ "ve_doi_giay": {
+  "ten": "đôi giày",
+  "tu_khoa": [
+   "giày"
+  ],
+  "may_ve": 1
  }
 }

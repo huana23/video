@@ -3630,5 +3630,13 @@
    "bó hoa"
   ],
   "may_ve": 1
+ },
+ "ve_to_giay_quyen_sach": {
+  "ten": "tờ giấy và quyển sách",
+  "tu_khoa": [
+   "giấy",
+   "quyển sách"
+  ],
+  "may_ve": 1
  }
 }
